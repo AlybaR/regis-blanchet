@@ -18,6 +18,24 @@ window.TRAVAUX = {
  },
  "activites": [
   {
+   "id": "0162805e44",
+   "date": "2026-11-25",
+   "heure": "15:00",
+   "type": "Séance publique",
+   "titre": "Questions d'actualité au gouvernement",
+   "source": "https://www.senat.fr/calendrier_activite/?matricule=21652W",
+   "source_libelle": "Tableau des activités principales, senat.fr"
+  },
+  {
+   "id": "dc8ddd9844",
+   "date": "2026-11-25",
+   "heure": "08:45",
+   "type": "Commission",
+   "titre": "Réunion de la commission de l'aménagement du territoire et du développement durable",
+   "source": "https://www.senat.fr/calendrier_activite/?matricule=21652W",
+   "source_libelle": "Tableau des activités principales, senat.fr"
+  },
+  {
    "id": "22468c75da",
    "date": "2026-11-24",
    "heure": "15:35",
@@ -247,8 +265,8 @@ window.TRAVAUX = {
    "source_libelle": "Question n° 10781, senat.fr"
   }
  ],
- "mis_a_jour_le": "2026-11-25",
- "mis_a_jour_le_fr": "25 novembre 2026",
+ "mis_a_jour_le": "2026-11-26",
+ "mis_a_jour_le_fr": "26 novembre 2026",
  "sources": [
   {
    "libelle": "Fiche officielle du sénateur",

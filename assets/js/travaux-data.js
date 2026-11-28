@@ -18,6 +18,15 @@ window.TRAVAUX = {
  },
  "activites": [
   {
+   "id": "c938785c96",
+   "date": "2026-11-26",
+   "heure": "09:30",
+   "type": "Séance publique",
+   "titre": "PJL2027 première partie",
+   "source": "https://www.senat.fr/calendrier_activite/?matricule=21652W",
+   "source_libelle": "Tableau des activités principales, senat.fr"
+  },
+  {
    "id": "0162805e44",
    "date": "2026-11-25",
    "heure": "15:00",
@@ -254,6 +263,17 @@ window.TRAVAUX = {
  ],
  "questions": [
   {
+   "id": "SEQ261110935",
+   "date": "2026-11-26",
+   "type": "Question écrite",
+   "titre": "Réglementation des poids total autorisé en charge des véhicules utilitaires professionnels",
+   "ministere": "Transports",
+   "statut": "En cours",
+   "reponse_le": null,
+   "source": "https://www.senat.fr/questions/base/2026/qSEQ261110935.html",
+   "source_libelle": "Question n° 10935, senat.fr"
+  },
+  {
    "id": "SEQ261110781",
    "date": "2026-11-19",
    "type": "Question écrite",
@@ -265,8 +285,8 @@ window.TRAVAUX = {
    "source_libelle": "Question n° 10781, senat.fr"
   }
  ],
- "mis_a_jour_le": "2026-11-26",
- "mis_a_jour_le_fr": "26 novembre 2026",
+ "mis_a_jour_le": "2026-11-28",
+ "mis_a_jour_le_fr": "28 novembre 2026",
  "sources": [
   {
    "libelle": "Fiche officielle du sénateur",

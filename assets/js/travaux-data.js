@@ -18,6 +18,15 @@ window.TRAVAUX = {
  },
  "activites": [
   {
+   "id": "1669c2e7d3",
+   "date": "2026-12-02",
+   "heure": "09:28",
+   "type": "Commission",
+   "titre": "Réunion de la commission de l'aménagement du territoire et du développement durable",
+   "source": "https://www.senat.fr/calendrier_activite/?matricule=21652W",
+   "source_libelle": "Tableau des activités principales, senat.fr"
+  },
+  {
    "id": "c938785c96",
    "date": "2026-11-26",
    "heure": "09:30",
@@ -285,8 +294,8 @@ window.TRAVAUX = {
    "source_libelle": "Question n° 10781, senat.fr"
   }
  ],
- "mis_a_jour_le": "2026-11-28",
- "mis_a_jour_le_fr": "28 novembre 2026",
+ "mis_a_jour_le": "2026-12-04",
+ "mis_a_jour_le_fr": "4 décembre 2026",
  "sources": [
   {
    "libelle": "Fiche officielle du sénateur",

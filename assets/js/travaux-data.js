@@ -18,6 +18,15 @@ window.TRAVAUX = {
  },
  "activites": [
   {
+   "id": "d11b89f19d",
+   "date": "2026-12-15",
+   "heure": "15:35",
+   "type": "Séance publique",
+   "titre": "Projet de loi : Cohésion républicaine",
+   "source": "https://www.senat.fr/calendrier_activite/?matricule=21652W",
+   "source_libelle": "Tableau des activités principales, senat.fr"
+  },
+  {
    "id": "1669c2e7d3",
    "date": "2026-12-02",
    "heure": "09:28",
@@ -294,8 +303,8 @@ window.TRAVAUX = {
    "source_libelle": "Question n° 10781, senat.fr"
   }
  ],
- "mis_a_jour_le": "2026-12-04",
- "mis_a_jour_le_fr": "4 décembre 2026",
+ "mis_a_jour_le": "2026-12-16",
+ "mis_a_jour_le_fr": "16 décembre 2026",
  "sources": [
   {
    "libelle": "Fiche officielle du sénateur",

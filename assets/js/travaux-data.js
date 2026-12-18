@@ -18,6 +18,15 @@ window.TRAVAUX = {
  },
  "activites": [
   {
+   "id": "a9f180a047",
+   "date": "2026-12-17",
+   "heure": "14:50",
+   "type": "Séance publique",
+   "titre": "Proposition de loi : Parkings hôpitaux",
+   "source": "https://www.senat.fr/calendrier_activite/?matricule=21652W",
+   "source_libelle": "Tableau des activités principales, senat.fr"
+  },
+  {
    "id": "5a65ebdef6",
    "date": "2026-12-16",
    "heure": "15:15",
@@ -312,8 +321,8 @@ window.TRAVAUX = {
    "source_libelle": "Question n° 10781, senat.fr"
   }
  ],
- "mis_a_jour_le": "2026-12-17",
- "mis_a_jour_le_fr": "17 décembre 2026",
+ "mis_a_jour_le": "2026-12-18",
+ "mis_a_jour_le_fr": "18 décembre 2026",
  "sources": [
   {
    "libelle": "Fiche officielle du sénateur",
